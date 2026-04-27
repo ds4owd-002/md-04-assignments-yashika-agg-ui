@@ -1,0 +1,189 @@
+---
+title: "Data assessment"
+subtitle: "Document your capstone project data"
+author: ""
+format:
+  html:
+    embed-resources: true
+editor: visual
+execute:
+  warning: false
+editor_options:
+  chunk_output_type: console
+---
+
+## Introduction
+
+This document will help you assess and document the data you're considering for your capstone project. You will evaluate 1-2 datasets to determine if they are suitable for public sharing and analysis.
+
+Follow the template below for each dataset you're considering.
+
+------------------------------------------------------------------------
+
+## Dataset 1
+
+### Dataset name and source
+
+**Name:**
+
+**Source:**
+
+### Description
+
+*What does this data contain? Write 1-2 paragraphs describing the dataset.*
+
+### Size and scope
+
+**Number of observations (rows):**
+
+**Number of variables (columns):**
+
+**Time period covered:**
+
+### Privacy assessment
+
+**Does it contain personal identifiers?**
+
+-   [ ] Yes
+-   [ ] No
+
+*If yes, which ones?*
+
+**Does it contain GPS coordinates?**
+
+-   [ ] Yes
+-   [ ] No
+
+**Does it contain other sensitive information?**
+
+-   [ ] Yes
+-   [ ] No
+
+*If yes, describe:*
+
+**Can you share it as-is, or does it need modification?**
+
+-   [ ] Can share as-is
+-   [ ] Needs modification
+
+### Required modifications
+
+*If your data needs modification before sharing, describe what changes are needed:*
+
+**Which variables need to be removed?**
+
+**Do you need to use a subset of the data?**
+
+**Do any variables need to be aggregated or anonymized?**
+
+### Analysis goals
+
+*What questions do you want to answer with this data? Write 2-3 sentences.*
+
+### Permission to share
+
+**Do you have permission to share this data publicly?**
+
+-   [ ] Yes
+-   [ ] No
+-   [ ] Need to confirm
+
+**If it's from your organization, have you confirmed you can share it?**
+
+-   [ ] Yes
+-   [ ] No
+-   [ ] Not applicable (not from an organization)
+-   [ ] Need to confirm
+
+------------------------------------------------------------------------
+
+## Dataset 2 (optional)
+
+*If you are considering a second dataset, complete the same assessment below.*
+
+### Dataset name and source
+
+**Name:**
+
+**Source:**
+
+### Description
+
+*What does this data contain? Write 1-2 paragraphs describing the dataset.*
+
+### Size and scope
+
+**Number of observations (rows):**
+
+**Number of variables (columns):**
+
+**Time period covered:**
+
+### Privacy assessment
+
+**Does it contain personal identifiers?**
+
+-   [ ] Yes
+-   [ ] No
+
+*If yes, which ones?*
+
+**Does it contain GPS coordinates?**
+
+-   [ ] Yes
+-   [ ] No
+
+**Does it contain other sensitive information?**
+
+-   [ ] Yes
+-   [ ] No
+
+*If yes, describe:*
+
+**Can you share it as-is, or does it need modification?**
+
+-   [ ] Can share as-is
+-   [ ] Needs modification
+
+### Required modifications
+
+*If your data needs modification before sharing, describe what changes are needed:*
+
+**Which variables need to be removed?**
+
+**Do you need to use a subset of the data?**
+
+**Do any variables need to be aggregated or anonymized?**
+
+### Analysis goals
+
+*What questions do you want to answer with this data? Write 2-3 sentences.*
+
+### Permission to share
+
+**Do you have permission to share this data publicly?**
+
+-   [ ] Yes
+-   [ ] No
+-   [ ] Need to confirm
+
+**If it's from your organization, have you confirmed you can share it?**
+
+-   [ ] Yes
+-   [ ] No
+-   [ ] Not applicable (not from an organization)
+-   [ ] Need to confirm
+
+------------------------------------------------------------------------
+
+## Task 5: Data communication
+
+**In the YAML header (between the three dashes at the top of the document)**
+
+1.  Add your name as the author of this document
+
+2.  Render the document and fix any errors
+
+## Task 6: Commit & Push & Issue
+
+-   Refer back to the instructions on the course website to complete the assignment: <https://ds4owd-002.github.io/website/content/assignments/md-04/am-04-1-data.html>
