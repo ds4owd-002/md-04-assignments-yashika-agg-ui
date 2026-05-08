@@ -1,7 +1,7 @@
 ---
 title: "Data assessment"
 subtitle: "Document your capstone project data"
-author: ""
+author: "Yashika Aggarwal"
 format:
   html:
     embed-resources: true
@@ -24,67 +24,73 @@ Follow the template below for each dataset you're considering.
 
 ### Dataset name and source
 
-**Name:**
+**Name: Indian Biogas Production Dataset**
 
-**Source:**
+**Source: Kaggle (**<https://www.kaggle.com/datasets/ucimachinelearning/indian-biogas-production-dataset>)
 
 ### Description
 
 *What does this data contain? Write 1-2 paragraphs describing the dataset.*
 
+Ans: This dataset contains operational and environmental data related to biogas production from an anaerobic digestion system. The observations span from January 2010 to December 2024 and include daily records of different organic feedstocks used for digestion, such as pig manure, kitchen food waste, chicken litter, cassava, bagasse feed, energy grass, banana shafts, alcohol waste, municipal residue, and fish waste. In addition, the dataset records supporting inputs like water, diesel consumption, and electricity use.
+
+The dataset also includes environmental and process parameters that may influence biogas yield, including temperature, humidity, rainfall, carbon-to-nitrogen (C/N) ratio, and digester temperature. The target variable is **biogas_production**, which represents the amount of biogas generated under different operating conditions. Overall, the dataset can be used for statistical analysis, process optimization, and forecasting related to renewable energy and waste-to-energy systems.
+
 ### Size and scope
 
-**Number of observations (rows):**
+**Number of observations (rows): 15,298**
 
-**Number of variables (columns):**
+**Number of variables (columns): 22**
 
-**Time period covered:**
+**Time period covered: January 2010** to **31 December 2024 (Daily biogas data)**
 
 ### Privacy assessment
 
 **Does it contain personal identifiers?**
 
 -   [ ] Yes
--   [ ] No
+-   [x] No
 
 *If yes, which ones?*
 
 **Does it contain GPS coordinates?**
 
 -   [ ] Yes
--   [ ] No
+-   [x] No
 
 **Does it contain other sensitive information?**
 
 -   [ ] Yes
--   [ ] No
+-   [x] No
 
 *If yes, describe:*
 
 **Can you share it as-is, or does it need modification?**
 
--   [ ] Can share as-is
+-   [x] Can share as-is
 -   [ ] Needs modification
 
 ### Required modifications
 
 *If your data needs modification before sharing, describe what changes are needed:*
 
-**Which variables need to be removed?**
+**Which variables need to be removed? None**
 
-**Do you need to use a subset of the data?**
+**Do you need to use a subset of the data? No**
 
-**Do any variables need to be aggregated or anonymized?**
+**Do any variables need to be aggregated or anonymized? No**
 
 ### Analysis goals
 
 *What questions do you want to answer with this data? Write 2-3 sentences.*
 
+Ans: This dataset can be used to investigate how different feedstocks and environmental conditions affect biogas production over time in India over 15 years. The analysis can help identify which variables, have the strongest influence on biogas yield. Additionally, the dataset can be used to explore seasonal trends and develop predictive models for estimating biogas production using R.
+
 ### Permission to share
 
 **Do you have permission to share this data publicly?**
 
--   [ ] Yes
+-   [x] Yes
 -   [ ] No
 -   [ ] Need to confirm
 
@@ -92,7 +98,7 @@ Follow the template below for each dataset you're considering.
 
 -   [ ] Yes
 -   [ ] No
--   [ ] Not applicable (not from an organization)
+-   [x] Not applicable (not from an organization)
 -   [ ] Need to confirm
 
 ------------------------------------------------------------------------
